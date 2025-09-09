@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XO Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Welcome to XO Game</h1>
+    <div id="game-board">
+        <div class="cell" data-cell-index="0" onclick="handleCellClick(0)"></div>
+        <div class="cell" data-cell-index="1" onclick="handleCellClick(1)"></div>
+        <div class="cell" data-cell-index="2" onclick="handleCellClick(2)"></div>
+        <div class="cell" data-cell-index="3" onclick="handleCellClick(3)"></div>
+        <div class="cell" data-cell-index="4" onclick="handleCellClick(4)"></div>
+        <div class="cell" data-cell-index="5" onclick="handleCellClick(5)"></div>
+        <div class="cell" data-cell-index="6" onclick="handleCellClick(6)"></div>
+        <div class="cell" data-cell-index="7" onclick="handleCellClick(7)"></div>
+        <div class="cell" data-cell-index="8" onclick="handleCellClick(8)"></div>
+    </div>
+    <button id="restart-button" onclick="restartGame()">Restart Game</button>
+    <script src="script.js"></script>
+</body>
+</html>
